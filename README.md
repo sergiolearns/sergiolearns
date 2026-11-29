@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
-- [Simulacro del examen de teoría de AG — el test de 20 preguntas con las reglas del Campus, sin negativos &lpar;y la trampa de las de varias correctas&rpar;](https://sergiolearns.com/simulacro-examen-ag-teoria/)
-- [Simulacro del examen práctico de AG — los ejercicios en papel de la ordinaria y la extraordinaria, con la solución paso a paso &lpar;y el apartado que vale 0 sin desarrollo&rpar;](https://sergiolearns.com/simulacro-examen-ag-practica/)
-- [Sistemas de numeración — teoría con los colores de una foto: binario, octal, hexadecimal y cambios de base paso a paso &lpar;y el atardecer que me salió azul marino&rpar;](https://sergiolearns.com/sistemas-de-numeracion/)
-- [Sistemas de numeración — práctica con problemas guiados paso a paso: de cualquier base a decimal, binario con coma, grupos de bits y una cuestión con el formato del examen &lpar;y la coma que dividí como si fuera un entero&rpar;](https://sergiolearns.com/sistemas-de-numeracion-practica/)
-- [Sistemas de numeración — ejercicios resueltos con los canales de un color, opacidades en binario, un color de 12 bits y un cuestionario para practicar &lpar;y el 256 que no cabía en 8 bits&rpar;](https://sergiolearns.com/sistemas-de-numeracion-ejercicios/)
+- [Matrices y sistemas en MATLAB — teoría para programar tu propio Gauss-Jordan, funciones con varias salidas y el determinante recursivo &lpar;y el ticket que no cuadraba por cinco céntimos&rpar;](https://sergiolearns.com/matlab-intensivo-matrices-y-sistemas/)
+- [Matrices y sistemas en MATLAB — ejercicios para programar tu Gauss-Jordan, un determinante recursivo y las cuentas del piso &lpar;y el sistema que fallé en el trabajo práctico 2&rpar;](https://sergiolearns.com/matlab-intensivo-matrices-y-sistemas-ejercicios/)
+- [Aritmética binaria — teoría con un ascensor: sumas con acarreo, restas con préstamo, signo-magnitud y complemento a 1 &lpar;y el sótano 8 de un edificio con tres&rpar;](https://sergiolearns.com/aritmetica-binaria/)
+- [Aritmética binaria — práctica con problemas guiados paso a paso: sumas y restas, multiplicar y dividir, signo-magnitud, C1 y una cuestión con el formato del examen &lpar;y los 3 viajes para 109 personas&rpar;](https://sergiolearns.com/aritmetica-binaria-practica/)
+- [Aritmética binaria — ejercicios resueltos con la báscula del ascensor, viajes en binario, un panel de 6 bits y un cuestionario para practicar &lpar;y el desbordamiento que no vi por mirar el acarreo&rpar;](https://sergiolearns.com/aritmetica-binaria-ejercicios/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
