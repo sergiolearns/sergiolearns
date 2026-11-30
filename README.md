@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
-- [Matrices y sistemas en MATLAB — teoría para programar tu propio Gauss-Jordan, funciones con varias salidas y el determinante recursivo &lpar;y el ticket que no cuadraba por cinco céntimos&rpar;](https://sergiolearns.com/matlab-intensivo-matrices-y-sistemas/)
-- [Matrices y sistemas en MATLAB — ejercicios para programar tu Gauss-Jordan, un determinante recursivo y las cuentas del piso &lpar;y el sistema que fallé en el trabajo práctico 2&rpar;](https://sergiolearns.com/matlab-intensivo-matrices-y-sistemas-ejercicios/)
-- [Aritmética binaria — teoría con un ascensor: sumas con acarreo, restas con préstamo, signo-magnitud y complemento a 1 &lpar;y el sótano 8 de un edificio con tres&rpar;](https://sergiolearns.com/aritmetica-binaria/)
-- [Aritmética binaria — práctica con problemas guiados paso a paso: sumas y restas, multiplicar y dividir, signo-magnitud, C1 y una cuestión con el formato del examen &lpar;y los 3 viajes para 109 personas&rpar;](https://sergiolearns.com/aritmetica-binaria-practica/)
-- [Aritmética binaria — ejercicios resueltos con la báscula del ascensor, viajes en binario, un panel de 6 bits y un cuestionario para practicar &lpar;y el desbordamiento que no vi por mirar el acarreo&rpar;](https://sergiolearns.com/aritmetica-binaria-ejercicios/)
+- [Espacios vectoriales en MATLAB — ejercicios para programar tu Gram-Schmidt, una proyección y la recta del gasto del móvil &lpar;y la base que fallé en el trabajo práctico 3&rpar;](https://sergiolearns.com/matlab-intensivo-espacios-vectoriales-ejercicios/)
+- [Espacios vectoriales en MATLAB — teoría para programar con bucles: bases que se eligen solas, tu propio Gram-Schmidt y la proyección como función &lpar;y la receta que no aportaba nada&rpar;](https://sergiolearns.com/matlab-intensivo-espacios-vectoriales/)
+- [Complemento a 2 — teoría con un cuentakilómetros que da la vuelta: invertir y sumar 1, el bit que pesa −128 y el desbordamiento que se ve en el signo &lpar;y el −128 que no quería cambiar de signo&rpar;](https://sergiolearns.com/complemento-a-2/)
+- [Complemento a 2 — práctica con problemas guiados paso a paso: obtener y deshacer el C2, rangos con n bits, restas en 4 y 8 bits y una suma encadenada con el formato del examen &lpar;y el acarreo que sumé por costumbre&rpar;](https://sergiolearns.com/complemento-a-2-practica/)
+- [Complemento a 2 — ejercicios resueltos con un cuentakilómetros de 8 bits, sumas que desbordan, un panel de 6 bits y un cuestionario para practicar &lpar;y el 9C que leí como 156&rpar;](https://sergiolearns.com/complemento-a-2-ejercicios/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
