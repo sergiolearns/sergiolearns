@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
-- [Espacios vectoriales en MATLAB — ejercicios para programar tu Gram-Schmidt, una proyección y la recta del gasto del móvil &lpar;y la base que fallé en el trabajo práctico 3&rpar;](https://sergiolearns.com/matlab-intensivo-espacios-vectoriales-ejercicios/)
-- [Espacios vectoriales en MATLAB — teoría para programar con bucles: bases que se eligen solas, tu propio Gram-Schmidt y la proyección como función &lpar;y la receta que no aportaba nada&rpar;](https://sergiolearns.com/matlab-intensivo-espacios-vectoriales/)
-- [Complemento a 2 — teoría con un cuentakilómetros que da la vuelta: invertir y sumar 1, el bit que pesa −128 y el desbordamiento que se ve en el signo &lpar;y el −128 que no quería cambiar de signo&rpar;](https://sergiolearns.com/complemento-a-2/)
-- [Complemento a 2 — práctica con problemas guiados paso a paso: obtener y deshacer el C2, rangos con n bits, restas en 4 y 8 bits y una suma encadenada con el formato del examen &lpar;y el acarreo que sumé por costumbre&rpar;](https://sergiolearns.com/complemento-a-2-practica/)
-- [Complemento a 2 — ejercicios resueltos con un cuentakilómetros de 8 bits, sumas que desbordan, un panel de 6 bits y un cuestionario para practicar &lpar;y el 9C que leí como 156&rpar;](https://sergiolearns.com/complemento-a-2-ejercicios/)
+- [Simulacro del examen final de ME1 — el parcial que te falta o la asignatura entera, con R al lado, cuatro versiones de cada modalidad &lpar;y cómo saber a cuál te presentas&rpar;](https://sergiolearns.com/simulacro-examen-me1-final/)
+- [Intensivo de R 5: estimación e intervalos — optimize, optim y tu propia función de intervalos con los goles de la liga del campus &lpar;y el 95 % que acertaba el 87 %&rpar;](https://sergiolearns.com/r-intensivo-estimacion-e-intervalos/)
+- [Intensivo de R 5: estimación e intervalos — ejercicios con la autonomía de mi patinete, optimize, optim y tu propia función de intervalos &lpar;y el máximo que estaba en el borde&rpar;](https://sergiolearns.com/r-intensivo-estimacion-e-intervalos-ejercicios/)
+- [Simulacro del EC2 de ME1 — 4 horas con R al lado, de la normal a los intervalos de confianza, cuatro versiones y nota sobre 50 &lpar;y por qué el ejercicio 1 vale el doble&rpar;](https://sergiolearns.com/simulacro-examen-me1-ec2/)
+- [Intervalos de confianza — ejercicios tipo examen con plátanos, riego y averías &lpar;y el pivote exacto que cae en la EC2&rpar;](https://sergiolearns.com/intervalos-de-confianza-ejercicios/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
