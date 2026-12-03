@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
-- [Simulacro del examen final de ME1 — el parcial que te falta o la asignatura entera, con R al lado, cuatro versiones de cada modalidad &lpar;y cómo saber a cuál te presentas&rpar;](https://sergiolearns.com/simulacro-examen-me1-final/)
-- [Intensivo de R 5: estimación e intervalos — optimize, optim y tu propia función de intervalos con los goles de la liga del campus &lpar;y el 95 % que acertaba el 87 %&rpar;](https://sergiolearns.com/r-intensivo-estimacion-e-intervalos/)
-- [Intensivo de R 5: estimación e intervalos — ejercicios con la autonomía de mi patinete, optimize, optim y tu propia función de intervalos &lpar;y el máximo que estaba en el borde&rpar;](https://sergiolearns.com/r-intensivo-estimacion-e-intervalos-ejercicios/)
-- [Simulacro del EC2 de ME1 — 4 horas con R al lado, de la normal a los intervalos de confianza, cuatro versiones y nota sobre 50 &lpar;y por qué el ejercicio 1 vale el doble&rpar;](https://sergiolearns.com/simulacro-examen-me1-ec2/)
-- [Intervalos de confianza — ejercicios tipo examen con plátanos, riego y averías &lpar;y el pivote exacto que cae en la EC2&rpar;](https://sergiolearns.com/intervalos-de-confianza-ejercicios/)
+- [Ejercicios de coma flotante IEEE 754 — vueltas, diferencias con el récord y un cronómetro antiguo de 16 bits &lpar;y el 3,25 que se me convirtió en 2,0000012&rpar;](https://sergiolearns.com/coma-flotante-ieee-754-ejercicios/)
+- [Coma flotante IEEE 754 — teoría con un cronómetro de carrera, el 1 implícito y el exceso 127 &lpar;y el cronómetro que no paraba nunca&rpar;](https://sergiolearns.com/coma-flotante-ieee-754/)
+- [Coma flotante IEEE 754 — práctica con cinco problemas guiados paso a paso, del decimal al hexadecimal &lpar;y el exponente que conté al revés en un simulacro&rpar;](https://sergiolearns.com/coma-flotante-ieee-754-practica/)
+- [Complejos y geometría en MATLAB — ejercicios para programar raíces n-ésimas, dibujar un logo en estrella y comprobar los cables de una tirolina &lpar;y los productos de vectores del trabajo práctico 1&rpar;](https://sergiolearns.com/matlab-intensivo-complejos-y-geometria-ejercicios/)
+- [Complejos y geometría en MATLAB — teoría para girar con exp&lpar;1i*θ&rpar;, programar las raíces n-ésimas y medir distancias con funciones &lpar;y el robot aspirador que siempre giraba a la izquierda&rpar;](https://sergiolearns.com/matlab-intensivo-complejos-y-geometria/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
