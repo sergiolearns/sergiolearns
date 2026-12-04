@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
-- [Ejercicios de coma flotante IEEE 754 — vueltas, diferencias con el récord y un cronómetro antiguo de 16 bits &lpar;y el 3,25 que se me convirtió en 2,0000012&rpar;](https://sergiolearns.com/coma-flotante-ieee-754-ejercicios/)
-- [Coma flotante IEEE 754 — teoría con un cronómetro de carrera, el 1 implícito y el exceso 127 &lpar;y el cronómetro que no paraba nunca&rpar;](https://sergiolearns.com/coma-flotante-ieee-754/)
-- [Coma flotante IEEE 754 — práctica con cinco problemas guiados paso a paso, del decimal al hexadecimal &lpar;y el exponente que conté al revés en un simulacro&rpar;](https://sergiolearns.com/coma-flotante-ieee-754-practica/)
-- [Complejos y geometría en MATLAB — ejercicios para programar raíces n-ésimas, dibujar un logo en estrella y comprobar los cables de una tirolina &lpar;y los productos de vectores del trabajo práctico 1&rpar;](https://sergiolearns.com/matlab-intensivo-complejos-y-geometria-ejercicios/)
-- [Complejos y geometría en MATLAB — teoría para girar con exp&lpar;1i*θ&rpar;, programar las raíces n-ésimas y medir distancias con funciones &lpar;y el robot aspirador que siempre giraba a la izquierda&rpar;](https://sergiolearns.com/matlab-intensivo-complejos-y-geometria/)
+- [Conjuntos y relaciones — teoría con las playlists de un viaje, diagramas de Venn y relaciones que se dibujan &lpar;y la canción que estaba en tres sitios a la vez&rpar;](https://sergiolearns.com/conjuntos-y-relaciones/)
+- [Conjuntos y relaciones — práctica guiada con tres playlists, una encuesta de música y relaciones que se corrigen casilla a casilla &lpar;y la transitiva que di por buena sin mirar&rpar;](https://sergiolearns.com/conjuntos-y-relaciones-practica/)
+- [Conjuntos y relaciones — ejercicios tipo examen con el vacío que no está vacío, aprobados que se solapan y relaciones que se corrigen par a par &lpar;y la clase que no sabía cuántos éramos&rpar;](https://sergiolearns.com/conjuntos-y-relaciones-ejercicios/)
+- [Códigos binarios: BCD, Gray y ASCII/Unicode — teoría con un microondas, la suma con +6 y un mando que solo cambia un bit &lpar;y el «EstÃ¡ listo» de mi primer script&rpar;](https://sergiolearns.com/codigos-binarios/)
+- [Códigos binarios — práctica con seis problemas guiados: BCD desde otras bases, sumas con +6, restas en C10, Gray y UTF-8 &lpar;y el 9 + 9 que me dio 12&rpar;](https://sergiolearns.com/codigos-binarios-practica/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
