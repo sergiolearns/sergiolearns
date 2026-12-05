@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
-- [Conjuntos y relaciones — teoría con las playlists de un viaje, diagramas de Venn y relaciones que se dibujan &lpar;y la canción que estaba en tres sitios a la vez&rpar;](https://sergiolearns.com/conjuntos-y-relaciones/)
-- [Conjuntos y relaciones — práctica guiada con tres playlists, una encuesta de música y relaciones que se corrigen casilla a casilla &lpar;y la transitiva que di por buena sin mirar&rpar;](https://sergiolearns.com/conjuntos-y-relaciones-practica/)
-- [Conjuntos y relaciones — ejercicios tipo examen con el vacío que no está vacío, aprobados que se solapan y relaciones que se corrigen par a par &lpar;y la clase que no sabía cuántos éramos&rpar;](https://sergiolearns.com/conjuntos-y-relaciones-ejercicios/)
-- [Códigos binarios: BCD, Gray y ASCII/Unicode — teoría con un microondas, la suma con +6 y un mando que solo cambia un bit &lpar;y el «EstÃ¡ listo» de mi primer script&rpar;](https://sergiolearns.com/codigos-binarios/)
-- [Códigos binarios — práctica con seis problemas guiados: BCD desde otras bases, sumas con +6, restas en C10, Gray y UTF-8 &lpar;y el 9 + 9 que me dio 12&rpar;](https://sergiolearns.com/codigos-binarios-practica/)
+- [Combinatoria y probabilidad discreta — teoría con la noche de juegos del piso, cartas, dados y bits &lpar;y los seises que sumé como si nada&rpar;](https://sergiolearns.com/combinatoria-y-probabilidad-discreta/)
+- [Combinatoria y probabilidad discreta — práctica guiada con rifas, fichas, pizzas, cadenas de bits y manos de póker paso a paso &lpar;y el «como mucho» que leí como «exactamente»&rpar;](https://sergiolearns.com/combinatoria-y-probabilidad-discreta-practica/)
+- [Combinatoria y probabilidad discreta — ejercicios tipo examen con contraseñas, comités, dados, una doble pareja y un cuestionario de teoría &lpar;y el podio que conté sin orden&rpar;](https://sergiolearns.com/combinatoria-y-probabilidad-discreta-ejercicios/)
+- [Detección y corrección de errores: paridad y Hamming — teoría con un mando de la tele, bits que vigilan a otros bits y el Hamming &lpar;7,4&rpar; &lpar;y la final en que la tele se fue sola al canal 7&rpar;](https://sergiolearns.com/deteccion-y-correccion-de-errores/)
+- [Detección y corrección de errores — práctica con seis problemas guiados: distancias, paridad, codificar y corregir con Hamming &lpar;7,4&rpar; y una cuestión tipo examen &lpar;y el bit que corregí contando desde la izquierda&rpar;](https://sergiolearns.com/deteccion-y-correccion-de-errores-practica/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
