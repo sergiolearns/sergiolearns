@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
-- [Combinatoria y probabilidad discreta — teoría con la noche de juegos del piso, cartas, dados y bits &lpar;y los seises que sumé como si nada&rpar;](https://sergiolearns.com/combinatoria-y-probabilidad-discreta/)
-- [Combinatoria y probabilidad discreta — práctica guiada con rifas, fichas, pizzas, cadenas de bits y manos de póker paso a paso &lpar;y el «como mucho» que leí como «exactamente»&rpar;](https://sergiolearns.com/combinatoria-y-probabilidad-discreta-practica/)
-- [Combinatoria y probabilidad discreta — ejercicios tipo examen con contraseñas, comités, dados, una doble pareja y un cuestionario de teoría &lpar;y el podio que conté sin orden&rpar;](https://sergiolearns.com/combinatoria-y-probabilidad-discreta-ejercicios/)
-- [Detección y corrección de errores: paridad y Hamming — teoría con un mando de la tele, bits que vigilan a otros bits y el Hamming &lpar;7,4&rpar; &lpar;y la final en que la tele se fue sola al canal 7&rpar;](https://sergiolearns.com/deteccion-y-correccion-de-errores/)
-- [Detección y corrección de errores — práctica con seis problemas guiados: distancias, paridad, codificar y corregir con Hamming &lpar;7,4&rpar; y una cuestión tipo examen &lpar;y el bit que corregí contando desde la izquierda&rpar;](https://sergiolearns.com/deteccion-y-correccion-de-errores-practica/)
+- [Teoría de grafos — teoría con las guaguas de Gran Canaria, grados, Euler, Hamilton y el algoritmo de Dijkstra &lpar;y la línea directa que tardaba más&rpar;](https://sergiolearns.com/teoria-de-grafos/)
+- [Teoría de grafos — práctica guiada con grados, matrices, isomorfismos, Euler, Hamilton y la tabla de Dijkstra paso a paso &lpar;y los asteriscos que puse al revés&rpar;](https://sergiolearns.com/teoria-de-grafos-practica/)
+- [Teoría de grafos — ejercicios tipo examen con grados, una matriz que esconde un bipartito, una rueda, un Dijkstra completo y un cuestionario de teoría &lpar;y el circuito de Euler que no existía&rpar;](https://sergiolearns.com/teoria-de-grafos-ejercicios/)
+- [Repertorio de instrucciones de MIPS — teoría con la comanda de un restaurante, formatos R, I y J en hexadecimal &lpar;y el add que escribí al revés&rpar;](https://sergiolearns.com/repertorio-de-instrucciones/)
+- [Repertorio de instrucciones de MIPS — práctica guiada con las comandas de la cocina, de ensamblador a hexadecimal y vuelta &lpar;y los saltos que «corregí» con QtSpim&rpar;](https://sergiolearns.com/repertorio-de-instrucciones-practica/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
