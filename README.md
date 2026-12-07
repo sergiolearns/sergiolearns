@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
-- [Teoría de grafos — teoría con las guaguas de Gran Canaria, grados, Euler, Hamilton y el algoritmo de Dijkstra &lpar;y la línea directa que tardaba más&rpar;](https://sergiolearns.com/teoria-de-grafos/)
-- [Teoría de grafos — práctica guiada con grados, matrices, isomorfismos, Euler, Hamilton y la tabla de Dijkstra paso a paso &lpar;y los asteriscos que puse al revés&rpar;](https://sergiolearns.com/teoria-de-grafos-practica/)
-- [Teoría de grafos — ejercicios tipo examen con grados, una matriz que esconde un bipartito, una rueda, un Dijkstra completo y un cuestionario de teoría &lpar;y el circuito de Euler que no existía&rpar;](https://sergiolearns.com/teoria-de-grafos-ejercicios/)
-- [Repertorio de instrucciones de MIPS — teoría con la comanda de un restaurante, formatos R, I y J en hexadecimal &lpar;y el add que escribí al revés&rpar;](https://sergiolearns.com/repertorio-de-instrucciones/)
-- [Repertorio de instrucciones de MIPS — práctica guiada con las comandas de la cocina, de ensamblador a hexadecimal y vuelta &lpar;y los saltos que «corregí» con QtSpim&rpar;](https://sergiolearns.com/repertorio-de-instrucciones-practica/)
+- [Árboles — teoría con el cuadro de un torneo, raíces, hojas, recorridos y códigos de Huffman &lpar;y la altura que conté de más&rpar;](https://sergiolearns.com/arboles-matematica-discreta/)
+- [Árboles — práctica guiada con un torneo de Catan, un árbol de búsqueda de juegos, la notación polaca y un Huffman de letras &lpar;y el sucesor que busqué en el lado equivocado&rpar;](https://sergiolearns.com/arboles-matematica-discreta-practica/)
+- [Árboles — ejercicios tipo examen con un cuadro de pádel, dorsales en un árbol de búsqueda y un Huffman con su árbol de expresión &lpar;y la escalera que no era Huffman&rpar;](https://sergiolearns.com/arboles-matematica-discreta-ejercicios/)
+- [Ruta de datos monociclo de MIPS — teoría con un tren y sus agujas, el camino de cada instrucción y sus señales &lpar;y la memoria que quise compartir&rpar;](https://sergiolearns.com/ruta-de-datos-monociclo/)
+- [Ruta de datos monociclo de MIPS — práctica guiada con los trenes de la estación, cables, señales y tiempo de ciclo &lpar;y el reloj que puse con la instrucción equivocada&rpar;](https://sergiolearns.com/ruta-de-datos-monociclo-practica/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
