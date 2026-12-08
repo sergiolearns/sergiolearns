@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
-- [Árboles — teoría con el cuadro de un torneo, raíces, hojas, recorridos y códigos de Huffman &lpar;y la altura que conté de más&rpar;](https://sergiolearns.com/arboles-matematica-discreta/)
-- [Árboles — práctica guiada con un torneo de Catan, un árbol de búsqueda de juegos, la notación polaca y un Huffman de letras &lpar;y el sucesor que busqué en el lado equivocado&rpar;](https://sergiolearns.com/arboles-matematica-discreta-practica/)
-- [Árboles — ejercicios tipo examen con un cuadro de pádel, dorsales en un árbol de búsqueda y un Huffman con su árbol de expresión &lpar;y la escalera que no era Huffman&rpar;](https://sergiolearns.com/arboles-matematica-discreta-ejercicios/)
-- [Ruta de datos monociclo de MIPS — teoría con un tren y sus agujas, el camino de cada instrucción y sus señales &lpar;y la memoria que quise compartir&rpar;](https://sergiolearns.com/ruta-de-datos-monociclo/)
-- [Ruta de datos monociclo de MIPS — práctica guiada con los trenes de la estación, cables, señales y tiempo de ciclo &lpar;y el reloj que puse con la instrucción equivocada&rpar;](https://sergiolearns.com/ruta-de-datos-monociclo-practica/)
+- [Autómatas finitos y expresiones regulares — teoría con la cerradura de la taquilla, AFD, AFND y el teorema de Kleene &lpar;y la λ que creí obligatoria&rpar;](https://sergiolearns.com/automatas-finitos-y-expresiones-regulares/)
+- [Autómatas finitos y expresiones regulares — práctica guiada con un contador de pulsaciones, una trampa, dos conversiones por subconjuntos y una expresión regular tipo examen &lpar;y el conjunto vacío que me dejé&rpar;](https://sergiolearns.com/automatas-finitos-y-expresiones-regulares-practica/)
+- [Autómatas finitos y expresiones regulares — ejercicios tipo examen con un AFD de cinco estados, un AFND con λ y el código que acaba en 011 &lpar;y la estrella que se comió lo que no era suyo&rpar;](https://sergiolearns.com/automatas-finitos-y-expresiones-regulares-ejercicios/)
+- [Unidad de control del MIPS — teoría con un túnel de lavado, la tabla de verdad de la ALU y un retrovisor que lo para todo &lpar;y el lw que me salió haciendo AND&rpar;](https://sergiolearns.com/unidad-de-control/)
+- [Unidad de control del MIPS — práctica guiada con la caja del túnel de lavado, puertas AND y OR y un caudalímetro que se desborda &lpar;y el resultado que juré que se guardaba&rpar;](https://sergiolearns.com/unidad-de-control-practica/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
