@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
-- [Autómatas finitos y expresiones regulares — teoría con la cerradura de la taquilla, AFD, AFND y el teorema de Kleene &lpar;y la λ que creí obligatoria&rpar;](https://sergiolearns.com/automatas-finitos-y-expresiones-regulares/)
-- [Autómatas finitos y expresiones regulares — práctica guiada con un contador de pulsaciones, una trampa, dos conversiones por subconjuntos y una expresión regular tipo examen &lpar;y el conjunto vacío que me dejé&rpar;](https://sergiolearns.com/automatas-finitos-y-expresiones-regulares-practica/)
-- [Autómatas finitos y expresiones regulares — ejercicios tipo examen con un AFD de cinco estados, un AFND con λ y el código que acaba en 011 &lpar;y la estrella que se comió lo que no era suyo&rpar;](https://sergiolearns.com/automatas-finitos-y-expresiones-regulares-ejercicios/)
-- [Unidad de control del MIPS — teoría con un túnel de lavado, la tabla de verdad de la ALU y un retrovisor que lo para todo &lpar;y el lw que me salió haciendo AND&rpar;](https://sergiolearns.com/unidad-de-control/)
-- [Unidad de control del MIPS — práctica guiada con la caja del túnel de lavado, puertas AND y OR y un caudalímetro que se desborda &lpar;y el resultado que juré que se guardaba&rpar;](https://sergiolearns.com/unidad-de-control-practica/)
+- [Autómatas de pila y máquinas de Turing — teoría con la pizzería del barrio, la pila de cajas, la cinta que se escribe, el problema de la parada y P frente a NP &lpar;y el programa que nadie puede escribir&rpar;](https://sergiolearns.com/automatas-de-pila-y-maquinas-de-turing/)
+- [Autómatas de pila y máquinas de Turing — práctica guiada con las comandas entre paréntesis, la pizza familiar con dos refrescos, la MT que suma 1 en binario, los turnos de reparto y un problema de examen paso a paso &lpar;y el acarreo que se me escapó por la izquierda&rpar;](https://sergiolearns.com/automatas-de-pila-y-maquinas-de-turing-practica/)
+- [Autómatas de pila y máquinas de Turing — ejercicios tipo examen con trazas de pila, una MT que cambia letras, el palíndromo con marca, clasificar problemas y un test de 18 preguntas &lpar;y la caja que se quedó en la moto&rpar;](https://sergiolearns.com/automatas-de-pila-y-maquinas-de-turing-ejercicios/)
+- [Segmentación del MIPS — teoría con una barra de bocadillos, cinco etapas a la vez y burbujas que nadie pidió &lpar;y el «5 veces más rápido» que me tacharon&rpar;](https://sergiolearns.com/segmentacion/)
+- [Segmentación del MIPS — práctica guiada con diagramas de varios ciclos, burbujas, anticipación y saltos &lpar;y los 25 ciclos que nunca existieron&rpar;](https://sergiolearns.com/segmentacion-practica/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
