@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
-- [Autómatas de pila y máquinas de Turing — teoría con la pizzería del barrio, la pila de cajas, la cinta que se escribe, el problema de la parada y P frente a NP &lpar;y el programa que nadie puede escribir&rpar;](https://sergiolearns.com/automatas-de-pila-y-maquinas-de-turing/)
-- [Autómatas de pila y máquinas de Turing — práctica guiada con las comandas entre paréntesis, la pizza familiar con dos refrescos, la MT que suma 1 en binario, los turnos de reparto y un problema de examen paso a paso &lpar;y el acarreo que se me escapó por la izquierda&rpar;](https://sergiolearns.com/automatas-de-pila-y-maquinas-de-turing-practica/)
-- [Autómatas de pila y máquinas de Turing — ejercicios tipo examen con trazas de pila, una MT que cambia letras, el palíndromo con marca, clasificar problemas y un test de 18 preguntas &lpar;y la caja que se quedó en la moto&rpar;](https://sergiolearns.com/automatas-de-pila-y-maquinas-de-turing-ejercicios/)
-- [Segmentación del MIPS — teoría con una barra de bocadillos, cinco etapas a la vez y burbujas que nadie pidió &lpar;y el «5 veces más rápido» que me tacharon&rpar;](https://sergiolearns.com/segmentacion/)
-- [Segmentación del MIPS — práctica guiada con diagramas de varios ciclos, burbujas, anticipación y saltos &lpar;y los 25 ciclos que nunca existieron&rpar;](https://sergiolearns.com/segmentacion-practica/)
+- [Rendimiento del computador — teoría con la caja del supermercado, el CPI medio y la ley de Amdahl &lpar;y el portátil de 3 GHz que no iba el doble&rpar;](https://sergiolearns.com/rendimiento/)
+- [Rendimiento del computador — práctica guiada con frecuencias, CPI medio, MIPS y la ley de Amdahl paso a paso &lpar;y la ganancia de 5 que no era&rpar;](https://sergiolearns.com/rendimiento-practica/)
+- [Rendimiento del computador — ejercicios con frecuencias, CPI medio, Amdahl y un ordenador que mejorar &lpar;y el compilador que defendí por sus MIPS&rpar;](https://sergiolearns.com/rendimiento-ejercicios/)
+- [Comida y peso — tu peso de verdad, la olla de casa y un gasto que se mide en vez de adivinarse](https://sergiolearns.com/gofio-comida-y-peso/)
+- [Fuera del plan — lo que hace Gofio cuando no sigues lo que propone, y una auditoría que encontró lo que yo no veía](https://sergiolearns.com/gofio-fuera-del-plan/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
