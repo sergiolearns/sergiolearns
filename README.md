@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
-- [Simulacro del examen de teoría de MD — los seis cuestionarios seguidos del Campus, con su reloj y su envío automático &lpar;y el tercio que resta cada fallo&rpar;](https://sergiolearns.com/simulacro-examen-md-teoria/)
-- [Simulacro del examen de problemas de aula de MD — los cuatro cuestionarios del Campus con problemas de desarrollar, respuesta entre opciones y la tabla de Dijkstra con su formato &lpar;y el guion que vale menos que un asterisco&rpar;](https://sergiolearns.com/simulacro-examen-md-problemas/)
-- [Memoria caché de mapeo directo — teoría con una mesa de estudio, la dirección partida en etiqueta e índice y los tres tipos de fallo &lpar;y la tabla de AEDV que por columnas tardaba seis veces más&rpar;](https://sergiolearns.com/memoria-cache/)
-- [Memoria caché de mapeo directo — práctica guiada con direcciones partidas, secuencias de accesos, el tamaño total y las escrituras paso a paso &lpar;y el primer acceso que marqué como conflicto&rpar;](https://sergiolearns.com/memoria-cache-practica/)
-- [Memoria caché de mapeo directo — ejercicios con direcciones de 32 bits, una secuencia con su estado final y dos vectores que se pisan &lpar;y los 512 bits que en realidad eran 728&rpar;](https://sergiolearns.com/memoria-cache-ejercicios/)
+- [Rendimiento de la caché, asociatividad y multinivel — ejercicios con el CPI real, una 2 vías con LRU y un reloj el doble de rápido &lpar;y el bloque que saqué por llegar primero&rpar;](https://sergiolearns.com/cache-asociativa-y-multinivel-ejercicios/)
+- [Pasos y predicciones — un Atajo del iPhone, un objetivo que sube contigo y predicciones que siempre dicen su margen](https://sergiolearns.com/gofio-pasos-y-predicciones/)
+- [Pulir — Gofio para cualquiera: la app vista con ojos de otro, copias y CSV, y una base del súper que por fin existe](https://sergiolearns.com/gofio-pulir/)
+- [Rendimiento de la caché, asociatividad y multinivel — teoría con una cocina, conjuntos de 2 vías y una caché L2 que salva la receta &lpar;y el 98 % de aciertos que me parecía perfecto&rpar;](https://sergiolearns.com/cache-asociativa-y-multinivel/)
+- [Rendimiento de la caché, asociatividad y multinivel — práctica guiada con el CPI con fallos, direcciones partidas en conjuntos, LRU y dos niveles paso a paso &lpar;y los fallos de datos que conté en todas las instrucciones&rpar;](https://sergiolearns.com/cache-asociativa-y-multinivel-practica/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
