@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
-- [Rendimiento del computador — teoría con la caja del supermercado, el CPI medio y la ley de Amdahl &lpar;y el portátil de 3 GHz que no iba el doble&rpar;](https://sergiolearns.com/rendimiento/)
-- [Rendimiento del computador — práctica guiada con frecuencias, CPI medio, MIPS y la ley de Amdahl paso a paso &lpar;y la ganancia de 5 que no era&rpar;](https://sergiolearns.com/rendimiento-practica/)
-- [Rendimiento del computador — ejercicios con frecuencias, CPI medio, Amdahl y un ordenador que mejorar &lpar;y el compilador que defendí por sus MIPS&rpar;](https://sergiolearns.com/rendimiento-ejercicios/)
-- [Comida y peso — tu peso de verdad, la olla de casa y un gasto que se mide en vez de adivinarse](https://sergiolearns.com/gofio-comida-y-peso/)
-- [Fuera del plan — lo que hace Gofio cuando no sigues lo que propone, y una auditoría que encontró lo que yo no veía](https://sergiolearns.com/gofio-fuera-del-plan/)
+- [Simulacro del examen de teoría de MD — los seis cuestionarios seguidos del Campus, con su reloj y su envío automático &lpar;y el tercio que resta cada fallo&rpar;](https://sergiolearns.com/simulacro-examen-md-teoria/)
+- [Simulacro del examen de problemas de aula de MD — los cuatro cuestionarios del Campus con problemas de desarrollar, respuesta entre opciones y la tabla de Dijkstra con su formato &lpar;y el guion que vale menos que un asterisco&rpar;](https://sergiolearns.com/simulacro-examen-md-problemas/)
+- [Memoria caché de mapeo directo — teoría con una mesa de estudio, la dirección partida en etiqueta e índice y los tres tipos de fallo &lpar;y la tabla de AEDV que por columnas tardaba seis veces más&rpar;](https://sergiolearns.com/memoria-cache/)
+- [Memoria caché de mapeo directo — práctica guiada con direcciones partidas, secuencias de accesos, el tamaño total y las escrituras paso a paso &lpar;y el primer acceso que marqué como conflicto&rpar;](https://sergiolearns.com/memoria-cache-practica/)
+- [Memoria caché de mapeo directo — ejercicios con direcciones de 32 bits, una secuencia con su estado final y dos vectores que se pisan &lpar;y los 512 bits que en realidad eran 728&rpar;](https://sergiolearns.com/memoria-cache-ejercicios/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
