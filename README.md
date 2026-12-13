@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
-- [Rendimiento de la caché, asociatividad y multinivel — ejercicios con el CPI real, una 2 vías con LRU y un reloj el doble de rápido &lpar;y el bloque que saqué por llegar primero&rpar;](https://sergiolearns.com/cache-asociativa-y-multinivel-ejercicios/)
-- [Pasos y predicciones — un Atajo del iPhone, un objetivo que sube contigo y predicciones que siempre dicen su margen](https://sergiolearns.com/gofio-pasos-y-predicciones/)
-- [Pulir — Gofio para cualquiera: la app vista con ojos de otro, copias y CSV, y una base del súper que por fin existe](https://sergiolearns.com/gofio-pulir/)
-- [Rendimiento de la caché, asociatividad y multinivel — teoría con una cocina, conjuntos de 2 vías y una caché L2 que salva la receta &lpar;y el 98 % de aciertos que me parecía perfecto&rpar;](https://sergiolearns.com/cache-asociativa-y-multinivel/)
-- [Rendimiento de la caché, asociatividad y multinivel — práctica guiada con el CPI con fallos, direcciones partidas en conjuntos, LRU y dos niveles paso a paso &lpar;y los fallos de datos que conté en todas las instrucciones&rpar;](https://sergiolearns.com/cache-asociativa-y-multinivel-practica/)
+- [Entrada/salida — teoría con una tarde de videojuegos, un ratón al que el PC pregunta mil veces por segundo y un SSD que solo cabe por DMA &lpar;y el disco que se comía la CPU entera&rpar;](https://sergiolearns.com/sistema-de-entrada-salida/)
+- [Entrada/salida — práctica guiada con el coste de consultar, interrupciones, DMA, el ancho de banda de un bus y el bucle de consulta en MIPS paso a paso &lpar;y el disco duro que clasifiqué como entrada&rpar;](https://sergiolearns.com/sistema-de-entrada-salida-practica/)
+- [Entrada/salida — ejercicios con un disco de tres maneras, una carga que no baja y periféricos para clasificar &lpar;y el bus que me salió más rápido que un SSD&rpar;](https://sergiolearns.com/sistema-de-entrada-salida-ejercicios/)
+- [Terminarla — tu rutina con el cuerpo, superseries y la bajada, entrenar fuera del plan y una semana que ya no es de lunes a domingo](https://sergiolearns.com/gofio-terminarla/)
+- [Cómo piensa Gofio — nada roto, menos texto, una guía con el porqué y compartir la molienda](https://sergiolearns.com/gofio-como-piensa-gofio/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
