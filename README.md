@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
+- [Cómo preparé IC1 e IC2 — de hacer apuntes a hacer exámenes &lpar;y C, procesos e hilos a base de repetir&rpar;](https://sergiolearns.com/como-prepare-ic1-e-ic2/)
 - [Simulacro de teoría de IC1 — el examen escrito con sus 9 cuestiones, en papel o en pantalla, cuatro versiones y el desarrollo paso a paso &lpar;y por qué la casilla sola no basta&rpar;](https://sergiolearns.com/simulacro-examen-ic1-teoria/)
 - [El log de Sergio — cómo monté un correo al mes con Brevo gratis, con doble confirmación, mi propio dominio y un chuletario de regalo](https://sergiolearns.com/newsletter-gratis-con-brevo/)
 - [La presentación — una página para quien llega de las redes, lo legal, «Ábrela en Safari» y que Google sepa qué es Gofio](https://sergiolearns.com/gofio-la-presentacion/)
 - [El lanzamiento — un vídeo en su octava versión, una música hecha de cero, siete carruseles y ocho reels, sin mi cara](https://sergiolearns.com/gofio-el-lanzamiento/)
-- [Entrada/salida — teoría con una tarde de videojuegos, un ratón al que el PC pregunta mil veces por segundo y un SSD que solo cabe por DMA &lpar;y el disco que se comía la CPU entera&rpar;](https://sergiolearns.com/sistema-de-entrada-salida/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
