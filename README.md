@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
+- [Cómo preparé AG, MD y MC — tres matemáticas, tres métodos &lpar;y un consejo un poco controversial&rpar;](https://sergiolearns.com/como-prepare-ag-md-y-mc/)
 - [Cómo preparé ME1 y ME2 — rehacer los exámenes suspendidos, mi script de R y el atasco con la regresión y el ANOVA](https://sergiolearns.com/como-prepare-me1-y-me2/)
 - [Cómo preparé IC1 e IC2 — de hacer apuntes a hacer exámenes &lpar;y C, procesos e hilos a base de repetir&rpar;](https://sergiolearns.com/como-prepare-ic1-e-ic2/)
 - [Simulacro de teoría de IC1 — el examen escrito con sus 9 cuestiones, en papel o en pantalla, cuatro versiones y el desarrollo paso a paso &lpar;y por qué la casilla sola no basta&rpar;](https://sergiolearns.com/simulacro-examen-ic1-teoria/)
 - [El log de Sergio — cómo monté un correo al mes con Brevo gratis, con doble confirmación, mi propio dominio y un chuletario de regalo](https://sergiolearns.com/newsletter-gratis-con-brevo/)
-- [La presentación — una página para quien llega de las redes, lo legal, «Ábrela en Safari» y que Google sepa qué es Gofio](https://sergiolearns.com/gofio-la-presentacion/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
