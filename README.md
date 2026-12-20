@@ -17,11 +17,11 @@ Datos y estadística (2º)    → lo siguiente
 ### Lo último en la web
 
 <!-- BLOG-POST-LIST:START -->
+- [Mi web era lenta y no lo sabía — de un 7 sobre 100 en el móvil a una página que ya no salta, lo que arreglé en dos fases y lo que todavía no](https://sergiolearns.com/velocidad-web/)
 - [Qué pago por tener una web — dominio, hosting, DNS y correo explicados con mis facturas reales &lpar;y el Black Friday en el que por fin lo entendí&rpar;](https://sergiolearns.com/dominio-y-hosting/)
 - [Cómo preparé EP — la asignatura sencilla que suspendí por no hacer tests &lpar;y cómo practicarlos&rpar;](https://sergiolearns.com/como-prepare-ep/)
 - [Cómo preparé AG, MD y MC — tres matemáticas, tres métodos &lpar;y un consejo un poco controversial&rpar;](https://sergiolearns.com/como-prepare-ag-md-y-mc/)
 - [Cómo preparé ME1 y ME2 — rehacer los exámenes suspendidos, mi script de R y el atasco con la regresión y el ANOVA](https://sergiolearns.com/como-prepare-me1-y-me2/)
-- [Cómo preparé IC1 e IC2 — de hacer apuntes a hacer exámenes &lpar;y C, procesos e hilos a base de repetir&rpar;](https://sergiolearns.com/como-prepare-ic1-e-ic2/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con lo que trabajo
